@@ -12,7 +12,6 @@ constexpr auto INF = LIM<{{cursor}}>::max() / 2;
 // {{ abbr: mod int 998244353 }}
 // {{ class: Utility }}
 // {{ pattern: using\smint }}
-// Published at https://github.com/torus711/cplib-cpp/util.cpp
 #include <atcoder/modint>
 using namespace atcoder;
 using MINT = modint998244353;
@@ -43,7 +42,6 @@ constexpr string DIR = "RDLUC";
 // {{ abbr: transpose vector< string >
 // {{ class: Utility }}
 // {{ pattern: std::vector<\sstd::string\s>\stranspose }}
-// Published at https://github.com/torus711/cplib-cpp/util.cpp
 std::vector< std::string > transpose( std::vector< std::string > &board )
 {
 	const int H = board.size(), W = board[0].size();

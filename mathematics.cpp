@@ -94,7 +94,6 @@ LL extgcd( LL a, LL b, LL &x, LL &y )
 // {{ class: math, numtheory }}
 // {{ pattern: vector< long long > primeFactorization( long long N ) }}
 // 素因数分解 O( √N )
-// Thi function is published at https://github.com/torus711/cplib-cpp/mathematics.cpp
 vector< long long > primeFactorization( long long N )
 {
 	if ( N == 1 )
@@ -127,7 +126,6 @@ vector< long long > primeFactorization( long long N )
 // {{ pattern: vector<bool> eratosthenes( const int N ) }}
 // 素数かどうかの表を計算
 // Eratosthenes の篩 : O( N log log N )
-// This function is published at https://github.com/torus711/cplib-cpp/mathematics.cpp
 vector<bool> eratosthenes( const int N )
 {
 	vector<bool> isPrime( N + 1, true );
@@ -158,7 +156,6 @@ vector<bool> eratosthenes( const int N )
 // {{ pattern: vector<int> getPrimes( const int N ) }}
 // N 以下の素数のリストを生成する
 // include : eratosthenes
-// This function is published at https://github.com/torus711/cplib-cpp/mathematics.cpp
 vector<int> getPrimes( const int N )
 {
 	vector<bool> isPrime = eratosthenes( N );
@@ -181,7 +178,6 @@ vector<int> getPrimes( const int N )
 // {{ class: math, numtheory }}
 // {{ pattern: bool\sisPrime }}
 // 素数判定 O(√N)
-// This function is published at https://github.com/torus711/cplib-cpp/mathematics.cpp
 bool isPrime( const long long N )
 {
 	if ( N < 2 )
@@ -209,7 +205,6 @@ bool isPrime( const long long N )
 // a^x を mod で求める
 // 反復二乗法
 // O( log x )
-// This function is published at https://github.com/torus711/cplib-cpp/mathematics.cpp
 long long mod_pow( long long a, long long x, long long mod )
 {
 	a %= mod;
@@ -249,7 +244,6 @@ int mod_inverse( long long a, long long p )
 // {{ class: math, numtheory }}
 // {{ pattern: class\smodFact }}
 // 素数を法とする剰余環での n! を求める
-// This class is published at https://github.com/torus711/cplib-cpp/mathematics.cpp
 class modFact
 {
 private:
@@ -304,7 +298,6 @@ public:
 // {{ pattern: class\smodConb }}
 // nCr
 // include : modFact, mod_inverse
-// This class is published at https://github.com/torus711/cplib-cpp/mathematics.cpp
 class modComb
 {
 private:
@@ -343,7 +336,6 @@ modComb nCr( {{ cursor }}, MOD );
 // {{ pattern: class\sPascalTriangle }}
 // パスカルの三角形による nCr on Z/mZ の計算
 // 前処理 \Theta( N^2 ), クエリ O( 1 )
-// This class is published at https://github.com/torus711/cplib-cpp/mathematics.cpp
 class PascalTriangle
 {
 private:

@@ -13,7 +13,6 @@ using minpque = std::priority_queue< T, std::vector< T >, std::greater< T > >;
 // {{ abbr: Disjoint Set Forest}}
 // {{ class: DataStructure }}
 // {{ pattern: class\DisjointSetForest$ }}
-// This class published at https://github.com/torus711/cplib-cpp/DataStructure.cpp
 class DisjointSetForest
 {
 protected:
@@ -113,7 +112,6 @@ public:
 // {{ require: DisjointSetForest }}
 // {{ class: DataStructure }}
 // {{ pattern: class\DisjointSetForestAssociated$ }}
-// This class published at https://github.com/torus711/cplib-cpp/DataStructure.cpp
 template < typename T >
 class DisjointSetForestAssociated : public DisjointSetForest
 {
@@ -183,7 +181,6 @@ public:
 // {{ require: DisjointSetForest }}
 // {{ class: DataStructure }}
 // {{ pattern: class\DisjointSetForest$ }}
-// This class published at https://github.com/torus711/cplib-cpp/DataStructure.cpp
 class DisjointSetForest2d : private DisjointSetForest
 {
 	const int H, W;
@@ -255,7 +252,6 @@ public:
 // {{ class: DataStructure }}
 // {{ pattern: class\sFenwickTree$ }}
 // Fenwick Tree ( Binary Indexed Tree )
-// This class published at https://github.com/torus711/cplib-cpp/DataStructure.cpp
 template < typename T >
 class FenwickTree 
 {
@@ -328,7 +324,6 @@ public:
 // {{ abbr: Fenwick Tree for 2D }}
 // {{ class: DataStructure }}
 // {{ pattern: class\sFenwickTree2d$ }}
-// This class published at https://github.com/torus711/cplib-cpp/DataStructure.cpp
 class FenwickTree2d
 {
 private:

@@ -6,7 +6,6 @@
 // {{ require: modint }}
 // {{ pattern: class\smodFact }}
 // 素数を法とする剰余環での n! を求める
-// This class is published at https://github.com/torus711/cplib-cpp/mathematicsACL.cpp
 class modFact
 {
 private:
@@ -61,7 +60,6 @@ public:
 // {{ pattern: class\smodConb }}
 // nCr
 // include : modFact
-// This class is published at https://github.com/torus711/cplib-cpp/mathematicsACL.cpp
 class modComb
 {
 private:

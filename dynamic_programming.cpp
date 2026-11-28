@@ -1,6 +1,5 @@
 // Å’·‹¤’Ê•”•ª—ñ‚ğ‹‚ß‚é
 // O( NM )
-// This function is published at https://github.com/torus711/cplib-cpp/dynamic_programming.cpp
 template < typename RandomAccessIterator, typename OutputIterator >
 OutputIterator longest_common_subsequence(
 		RandomAccessIterator first1, RandomAccessIterator last1, 
@@ -54,7 +53,6 @@ OutputIterator longest_common_subsequence(
 
 // Å’·’P’²‘‰Á•”•ª—ñ‚ğ‹‚ß‚é
 // O( n log n )
-// This function is published at https://github.com/torus711/cplib-cpp/dynamic_programming.cpp
 template < typename ForwardIterator,
 		 typename T = typename std::iterator_traits< ForwardIterator >::value_type,
 		 typename Compare = std::less< T > >

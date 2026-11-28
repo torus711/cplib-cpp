@@ -77,7 +77,6 @@ private:
 // {{ class: Graph, Flow }}
 // {{ pattern: class\sDinic }}
 // 最大流（ Dinic 法 ） O( |E||V|^2 )
-// This class is published ad https://github.com/torus711/cplib-cpp/flow.cpp
 class Dinic
 {
 	struct Edge
@@ -181,7 +180,6 @@ private:
 // {{ class: Graph, Flow }}
 // {{ pattern: class\sBipartiteMatching }}
 // 二部グラフ最大マッチング O( |V||E| )
-// This class is published ad https://github.com/torus711/cplib-cpp/flow.cpp
 class BipartiteMatching
 {
 private:
@@ -253,7 +251,6 @@ private:
 // {{ class: Graph, Flow }}
 // {{ pattern: class\sBipartiteMatching }}
 // 最小費用流 O( F |E| log |V| )
-// This class is published ad https://github.com/torus711/cplib-cpp/flow.cpp
 class MinimumCostFlow
 {
 private:

@@ -118,7 +118,6 @@ std::vector< int > rollingHash( const std::vector< Type > &S, const std::vector<
 // {{ abbr: Manacher }}
 // {{ class: String }}
 // reference: https://snuke.hatenablog.com/entry/2014/12/02/235837
-// This function is published at https://github.com/torus711/cplib-cpp/string.cpp
 std::vector< int > manacher( const string &S )
 {
 	const int N = S.size();

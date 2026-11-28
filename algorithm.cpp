@@ -4,7 +4,6 @@
 // {{ abbr: binary method }}
 // {{ class: Algorithm }}
 // {{ pattern: Num binary_method }}
-// This function published at https://github.com/torus711/cplib-cpp/algorithm.cpp
 template < typename Num, typename F >
 Num binary_method( const F &f, Num ok, Num ng )
 {
@@ -22,7 +21,6 @@ Num binary_method( const F &f, Num ok, Num ng )
 // {{ abbr: Partial Sum}}
 // {{ class: Algorithm }}
 // {{ pattern: class\sPsum }}
-// This struct published at https://github.com/torus711/cplib-cpp/algorithm.cpp
 template < typename T >
 struct Psum
 {
@@ -55,7 +53,6 @@ struct Psum
 // 累積和による区間 Sum クエリ
 // 前処理 O( HW )
 // クエリ O( 1 )
-// This class published at https://github.com/torus711/cplib-cpp/algorithm.cpp
 class PartialSum2d
 {
 private:
@@ -152,7 +149,6 @@ private:
 // いもす法による区間加算クエリ
 // 加算 O( 1 )
 // 集計 O( HW )
-// This class published at https://github.com/torus711/cplib-cpp/algorithm.cpp
 class Imos2d
 {
 private:
@@ -217,7 +213,6 @@ private:
 // {{ abbr: Run Length Encode }}
 // {{ class: Algorithm }}
 // {{ pattern: run_length_encode }}
-// This function published at https://github.com/torus711/cplib-cpp/algorithm.cpp
 template < typename ForwardIterator >
 auto run_length_encode( ForwardIterator first, const ForwardIterator last )
 {

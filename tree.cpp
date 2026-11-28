@@ -5,7 +5,6 @@
 // 木の直径またはその端点を求める
 // DFS 二回
 // O( |V| )
-// This class is published at https://github.com/torus711/cplib-cpp/tree.cpp
 class TreeDiameter
 {
 private:
@@ -77,7 +76,6 @@ private:
 // 二点間距離もいける
 // 前処理 O( N log N )
 // クエリ O( log N )
-// This class is published at https://github.com/torus711/cplib-cpp/tree.cpp
 class LowestCommonAncestor
 {
 private:
