@@ -90,9 +90,9 @@ template < typename C, typename F > void EACH( C &c, F &&f ) { std::for_each( st
 template < typename T > inline bool chmin( T &a, const T &b ){ if ( b < a ) { a = b; return true; } return false; }
 template < typename T > inline bool chmax( T &a, const T &b ){ if ( a < b ) { a = b; return true; } return false; }
 
-class YESNO { const bool upper = false; bool cond;
+class YESNO { const bool upper = false; bool cond = false;
 	public: YESNO() : upper( true ) { return; }
-	YESNO( bool c ) : upper( false ), cond( c ) { return; }
+	YESNO( bool c ) : cond( c ) { return; }
 	YESNO &operator()( const bool c ) { cond = c; return *this; }
 	friend std::ostream& operator<<( std::ostream &, const YESNO & ); };
 inline std::ostream& operator<<( std::ostream &s, const YESNO &yesno ) { s << ( yesno.upper ? ( yesno.cond ? "YES" : "NO" ) : ( yesno.cond ? "Yes" : "No" ) ); return s; }
