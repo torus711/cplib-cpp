@@ -138,4 +138,25 @@ std::vector< int > manacher( const string &S )
 	return res;
 }
 
+template < typename It >
+std::vector< int > manacher( const It start, const It last )
+{
+	const int N = distance( start, last );
+	std::vector< int > res( N );
+	for ( int i = 0, j = 0; i < N; )
+	{
+		while ( 0 <= i - j  && i + j < N && *( start + i - j ) == *( start + i + j ) ) ++j;
+		res[i] = j;
+		int k = 1;
+		while ( 0 <= i - k && k + res[ i - k ] < j )
+		{
+			res[ i + k ] = res[ i - k ];
+			++k;
+		}
+		i += k;
+		j -= k;
+	}
+	return res;
+}
+
 // END SNIPLATE
